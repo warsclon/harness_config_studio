@@ -1,5 +1,10 @@
 # Harness Config Studio
 
+> **This TypeScript app is frozen at 0.2.8.** Its successor is a native macOS app written
+> in Rust, Harness Config Studio (harness-studio-app), with the same inventory JSON
+> (`schemaVersion` 1) and the same data folder (`~/.harness_config_studio`), so you can
+> switch without losing settings or backups. This package gets no new features.
+
 **One local workspace for the instructions, settings and skills across your coding agents and projects.**
 
 Codex · Claude Code · OpenCode · Pi
